@@ -1,16 +1,16 @@
-import { Button } from "~/components/ui/button"
+
+import {HammerIcon} from "lucide-react"
 
 export default function Home() {
   return (
-    <div className="flex min-h-svh p-6">
-      <div className="flex max-w-md min-w-0 flex-col gap-4 text-sm leading-loose">
-        <div>
-          <h1 className="font-medium">Project ready!</h1>
-          <p>You may now add components and start building.</p>
-          <p>We&apos;ve already added the button component for you.</p>
-          <Button className="mt-2">Button</Button>
+    <div className="flex flex-col min-h-svh p-6 items-center">
+        <div className="flex gap-6 items-center">
+          <HammerIcon/>
+          <h1 className="font-medium">Work in Progress!</h1>
+          <HammerIcon/> 
         </div>
-      </div>
+        <span className="h-4"/>
+        <p>Check back in a while for a more developed site.</p>
     </div>
   )
 }

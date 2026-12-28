@@ -9,6 +9,7 @@ import {
 
 import type { Route } from "./+types/root"
 import "./app.css"
+import { ThemeProvider } from "next-themes"
 
 export function Layout({ children }: { children: React.ReactNode }) {
   return (
@@ -20,7 +21,15 @@ export function Layout({ children }: { children: React.ReactNode }) {
         <Links />
       </head>
       <body>
-        {children}
+        <ThemeProvider
+            attribute="class"
+            defaultTheme="system"
+            enableSystem
+            disableTransitionOnChange
+        >
+          {children}  
+
+        </ThemeProvider>
         <ScrollRestoration />
         <Scripts />
       </body>
