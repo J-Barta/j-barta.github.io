@@ -37,4 +37,4 @@ jobs:
       - name: Deploy gh-pages branch
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: npx gh-pages -d build/client -b gh-pages -r "https://x-access-token:${GITHUB_TOKEN}@github.com/J-Barta/krillion_stats_site.git"
+        run: npx gh-pages -d build/client -b gh-pages -r "https://x-access-token:${GITHUB_TOKEN}@github.com/J-Barta/j-barta-github.io.git"
