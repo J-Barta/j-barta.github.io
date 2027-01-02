@@ -10,6 +10,8 @@ import {
 import type { Route } from "./+types/root"
 import "./app.css"
 import { ThemeProvider } from "next-themes"
+import { SidebarProvider, SidebarTrigger } from "./components/ui/sidebar"
+import { AppSidebar } from "./components/app-sidebar"
 
 export function Layout({ children }: { children: React.ReactNode }) {
   return (
@@ -21,13 +23,15 @@ export function Layout({ children }: { children: React.ReactNode }) {
         <Links />
       </head>
       <body>
+        
         <ThemeProvider
             attribute="class"
             defaultTheme="system"
             enableSystem
             disableTransitionOnChange
         >
-          {children}  
+              {children}
+
 
         </ThemeProvider>
         <ScrollRestoration />
